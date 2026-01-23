@@ -85,13 +85,19 @@ xiaohongshu-skills/
 
 **第二步：安装插件**
 
+**方法1：安装本插件（小红书技能）**
 ```bash
-# 在 Claude Code 中执行插件安装命令
+# 在 Claude Code 中执行
 /plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
 ```
 
-或者手动克隆：
+**方法2：安装官方技能库**
+```bash
+# 在 Claude Code 中执行（安装 Claude 官方技能）
+/plugin marketplace add anthropics/skills
+```
 
+**方法3：手动克隆（开发模式）**
 ```bash
 git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
@@ -355,17 +361,23 @@ cd xiaohongshu-skills
 
 ## 📞 如何使用
 
-### Claude Code 插件安装（推荐）
+### Claude Code 插件安装
 
 本项目已配置为 Claude Code 插件格式。
 
-**安装方式**：
+**安装方式1：直接安装本插件**
 ```bash
 # 在 Claude Code 中执行
 /plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
 ```
 
-或者将项目克隆到本地：
+**安装方式2：从插件市场安装官方技能**
+```bash
+# 在 Claude Code 中执行（安装 Claude 官方技能库）
+/plugin marketplace add anthropics/skills
+```
+
+**安装方式3：手动克隆（开发模式）**
 ```bash
 git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
