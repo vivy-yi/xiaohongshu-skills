@@ -92,10 +92,10 @@ git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
 
 # 2. 在 Claude Code 中添加市场
-/plugin marketplace add vivy-yi/xiaohongshu
+/plugin marketplace add vivy-yi/xiaohongshu-skills
 
 # 3. 安装插件
-/plugin install skills@vivy-yi/xiaohongshu
+/plugin install xiaohongshu-complete-skills@xiaohongshu-skills
 ```
 
 **方法2：手动克隆（开发模式）**
@@ -374,10 +374,10 @@ git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
 
 # 2. 添加市场
-/plugin marketplace add vivy-yi/xiaohongshu
+/plugin marketplace add vivy-yi/xiaohongshu-skills
 
 # 3. 安装插件
-/plugin install skills@vivy-yi/xiaohongshu
+/plugin install xiaohongshu-complete-skills@xiaohongshu-skills
 ```
 
 **安装方式2：手动克隆（开发模式）**
