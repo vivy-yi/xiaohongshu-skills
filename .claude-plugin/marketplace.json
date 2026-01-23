@@ -1,13 +1,23 @@
 {
-  "name": "xiaohongshu-skills",
-  "version": "3.0.0",
-  "description": "144个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。",
-  "author": {
+  "name": "xiaohongshu-skills-marketplace",
+  "owner": {
     "name": "vivy-yi",
     "email": "xiaoluopupu@gmail.com"
   },
-  "homepage": "https://github.com/vivy-yi/xiaohongshu-skills",
-  "repository": "https://github.com/vivy-yi/xiaohongshu-skills.git",
-  "license": "MIT",
-  "keywords": ["xiaohongshu", "red-book", "social-media", "content-creation", "e-commerce", "account-operations", "data-analytics", "marketing"]
+  "metadata": {
+    "description": "Complete Xiaohongshu (Little Red Book) operations skills library - 144 skills covering content creation, account management, community engagement, data analytics, e-commerce conversion, platform rules, tools ecosystem, marketing promotion, and growth strategies",
+    "version": "3.0.0"
+  },
+  "plugins": [
+    {
+      "name": "xiaohongshu-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "description": "144个完整的小红书运营技能 - 覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类",
+      "version": "3.0.0",
+      "strict": false
+    }
+  ]
 }

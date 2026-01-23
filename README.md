@@ -85,22 +85,24 @@ xiaohongshu-skills/
 
 **第二步：安装插件**
 
-**方法1：安装本插件（小红书技能）**
+**方法1：从 GitHub 安装（推荐）**
 ```bash
-# 在 Claude Code 中执行
-/plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
+# 1. 克隆仓库
+git clone https://github.com/vivy-yi/xiaohongshu-skills.git
+cd xiaohongshu-skills
+
+# 2. 在 Claude Code 中添加市场
+/plugin marketplace add vivy-yi/xiaohongshu-skills
+
+# 3. 安装插件
+/plugin install xiaohongshu-skills@vivy-yi/xiaohongshu-skills
 ```
 
-**方法2：安装官方技能库**
-```bash
-# 在 Claude Code 中执行（安装 Claude 官方技能）
-/plugin marketplace add anthropics/skills
-```
-
-**方法3：手动克隆（开发模式）**
+**方法2：手动克隆（开发模式）**
 ```bash
 git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
+# Claude Code 会自动识别 marketplace.json 并加载技能
 ```
 
 **第三步：开始对话**
@@ -363,21 +365,22 @@ cd xiaohongshu-skills
 
 ### Claude Code 插件安装
 
-本项目已配置为 Claude Code 插件格式。
+本项目已配置为 Claude Code Marketplace 插件格式。
 
-**安装方式1：直接安装本插件**
+**安装方式1：通过 Marketplace 安装（推荐）**
 ```bash
-# 在 Claude Code 中执行
-/plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
+# 1. 克隆仓库
+git clone https://github.com/vivy-yi/xiaohongshu-skills.git
+cd xiaohongshu-skills
+
+# 2. 添加市场
+/plugin marketplace add vivy-yi/xiaohongshu-skills
+
+# 3. 安装插件
+/plugin install xiaohongshu-skills@vivy-yi/xiaohongshu-skills
 ```
 
-**安装方式2：从插件市场安装官方技能**
-```bash
-# 在 Claude Code 中执行（安装 Claude 官方技能库）
-/plugin marketplace add anthropics/skills
-```
-
-**安装方式3：手动克隆（开发模式）**
+**安装方式2：手动克隆（开发模式）**
 ```bash
 git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
