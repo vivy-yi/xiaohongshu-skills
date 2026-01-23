@@ -53,7 +53,7 @@ git clone https://github.com/yourusername/xiaohongshu-skills.git
 cd xiaohongshu-skills
 ```
 
-**就这么简单！** Claude Code 会自动识别 `.claude-plugin/plugin.json` 并自动发现 skills/ 目录中的所有 139 个技能。
+**就这么简单！** Claude Code 会自动识别 `.claude-plugin/marketplace.json` 并自动发现 skills/ 目录中的所有 139 个技能。
 
 ### 第二步：开始使用
 
@@ -727,14 +727,14 @@ Claude (使用 monetization-strategy):
 ### Q1: 技能没有被自动加载？
 
 **可能原因**：
-1. `.claude-plugin/plugin.json` 文件缺失
+1. `.claude-plugin/marketplace.json` 文件缺失
 2. 技能的 YAML frontmatter 格式错误
 3. Claude Code 未扫描到插件
 
 **解决方法**：
 ```bash
-# 1. 检查 plugin.json
-cat .claude-plugin/plugin.json
+# 1. 检查 marketplace.json
+cat .claude-plugin/marketplace.json
 
 # 2. 检查技能 frontmatter
 head -5 skills/01-内容创作/account-positioning/SKILL.md
@@ -1246,7 +1246,7 @@ Claude 会：
 
 ```
 xiaohongshu-skills/
-├── .claude-plugin/plugin.json  # 插件配置
+├── .claude-plugin/marketplace.json  # 插件配置
 ├── skills/                       # 139个技能（自动发现）
 │   ├── 01-内容创作/
 │   ├── 02-账号运营/
