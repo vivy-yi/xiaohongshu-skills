@@ -11,7 +11,7 @@
 这不是一个普通的文档库，而是 **Claude Code 的插件系统**。
 
 **核心价值**：
-- 通过 `.claude-plugin/marketplace.json` 定义插件
+- 通过 `.claude-plugin/plugin.json` 定义插件
 - Claude Code 自动从 `skills/` 目录发现所有技能
 - 139个技能覆盖小红书运营全链路
 - 在对话中自动触发相关技能
@@ -25,7 +25,7 @@
 ```
 xiaohongshu-skills/
 ├── .claude-plugin/
-│   └── marketplace.json           # 插件配置文件
+│   └── plugin.json           # 插件配置文件
 ├── skills/                   # 139个技能目录（自动发现）
 │   ├── 01-内容创作/
 │   ├── 02-账号运营/
@@ -34,7 +34,7 @@ xiaohongshu-skills/
 ```
 
 **关键文件**：
-- `.claude-plugin/marketplace.json` - 定义插件基本信息（名称、版本、描述）
+- `.claude-plugin/plugin.json` - 定义插件基本信息（名称、版本、描述）
 - `skills/` 目录 - Claude Code **自动发现**所有技能
 - 每个技能目录包含 `SKILL.md` 文件
 - 每个 `SKILL.md` 包含 YAML frontmatter（`name` 和 `description`）
@@ -53,7 +53,7 @@ xiaohongshu-skills/
 ```
 
 Claude Code 会：
-1. 读取 `.claude-plugin/marketplace.json`
+1. 读取 `.claude-plugin/plugin.json`
 2. 自动从 `skills/` 目录发现所有技能
 3. 安装到 `~/.claude/skills/`
 4. 技能立即可用
@@ -71,7 +71,7 @@ cd xiaohongshu-skills
 **Claude Code 会自动识别**：
 - 当你在该目录中打开 Claude Code 时
 - 或当该项目被添加到插件路径时
-- Claude Code 读取 `marketplace.json` 并自动发现 `skills/` 目录中的所有技能
+- Claude Code 读取 `plugin.json` 并自动发现 `skills/` 目录中的所有技能
 
 ### 方法3: 开发模式
 
@@ -95,8 +95,8 @@ cd xiaohongshu-skills
 ### 检查插件配置
 
 ```bash
-# 查看 marketplace.json
-cat .claude-plugin/marketplace.json
+# 查看 plugin.json
+cat .claude-plugin/plugin.json
 
 # 应该看到：
 # - name: "xiaohongshu-skills"
@@ -147,7 +147,7 @@ Claude 应该:
 
 ## 🎭 插件工作原理
 
-### marketplace.json 结构（官方格式）
+### plugin.json 结构（官方格式）
 
 ```json
 {
@@ -174,7 +174,7 @@ Claude 应该:
    ↓
 2. 扫描 .claude-plugin/ 目录
    ↓
-3. 读取 marketplace.json（获取插件基本信息）
+3. 读取 plugin.json（获取插件基本信息）
    ↓
 4. 自动扫描 skills/ 目录
    ↓
@@ -350,14 +350,14 @@ Claude (使用 basic-data-analysis 技能):
 ### Q1: 技能没有被自动加载？
 
 **可能原因**:
-1. `marketplace.json` 路径不正确
+1. `plugin.json` 路径不正确
 2. Claude Code 未扫描到插件
 3. 技能的 YAML frontmatter 有问题
 
 **解决方法**:
 ```bash
-# 1. 检查 marketplace.json
-cat .claude-plugin/marketplace.json
+# 1. 检查 plugin.json
+cat .claude-plugin/plugin.json
 
 # 2. 检查技能 frontmatter
 head -5 skills/01-内容创作/account-positioning/SKILL.md
@@ -368,7 +368,7 @@ head -5 skills/01-内容创作/account-positioning/SKILL.md
 ### Q2: 安装后技能不生效？
 
 **检查清单**:
-- [ ] `.claude-plugin/marketplace.json` 存在
+- [ ] `.claude-plugin/plugin.json` 存在
 - [ ] `skills/` 目录结构正确
 - [ ] 每个技能有 `SKILL.md` 文件
 - [ ] `SKILL.md` 有正确的 YAML frontmatter
@@ -415,7 +415,7 @@ description: Use when user asks about XXX
 EOF
 
 # 3. 完成！Claude Code 会自动发现新技能
-# 无需手动更新 marketplace.json（技能自动发现）
+# 无需手动更新 plugin.json（技能自动发现）
 ```
 
 ---
@@ -426,7 +426,7 @@ EOF
 
 - [ ] 已克隆或下载项目
 - [ ] 项目目录包含 `.claude-plugin/` 目录
-- [ ] `.claude-plugin/marketplace.json` 文件存在
+- [ ] `.claude-plugin/plugin.json` 文件存在
 
 ### 安装后
 
