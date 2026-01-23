@@ -1,16 +1,16 @@
 {
-  "name": "xiaohongshu-skills-marketplace",
+  "name": "xiaohongshu",
   "owner": {
     "name": "vivy-yi",
     "email": "xiaoluopupu@gmail.com"
   },
   "metadata": {
-    "description": "Complete Xiaohongshu (Little Red Book) operations skills library - 144 skills covering content creation, account management, community engagement, data analytics, e-commerce conversion, platform rules, tools ecosystem, marketing promotion, and growth strategies",
+    "description": "Xiaohongshu (Little Red Book) operations skills marketplace - 144 skills covering content creation, account management, community engagement, data analytics, e-commerce conversion, platform rules, tools ecosystem, marketing promotion, and growth strategies",
     "version": "3.0.0"
   },
   "plugins": [
     {
-      "name": "xiaohongshu-skills",
+      "name": "skills",
       "source": {
         "source": "local",
         "path": "./"
