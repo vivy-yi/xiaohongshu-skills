@@ -55,8 +55,8 @@ skills/                    # 139个技能详细文档
 git clone https://github.com/yourusername/xiaohongshu-skills.git
 cd xiaohongshu-skills
 
-# Claude Code 会自动识别 .claude-plugin/marketplace.json
-# 并加载所有 139 个技能
+# Claude Code 会自动识别 .claude-plugin/plugin.json
+# 并自动发现 skills/ 目录中的所有技能
 ```
 
 **开始使用**：

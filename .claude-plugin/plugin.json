@@ -1,0 +1,9 @@
+{
+  "name": "xiaohongshu-skills",
+  "version": "3.0.0",
+  "description": "144个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。",
+  "author": "Xiaohongshu Skills Team",
+  "email": "xiaohongshu-skills@example.com",
+  "homepage": "https://github.com/vivy-yi/xiaohongshu-skills",
+  "repository": "https://github.com/vivy-yi/xiaohongshu-skills.git"
+}

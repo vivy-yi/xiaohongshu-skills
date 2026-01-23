@@ -24,7 +24,7 @@
 ```
 xiaohongshu-skills/
 ├── .claude-plugin/           # Claude Code 插件配置
-│   └── marketplace.json      # 插件市场配置文件
+│   └── plugin.json           # 插件配置文件
 ├── README.md (本文件)
 ├── USER_GUIDE.md             # ⭐ 完整使用指南（推荐首先阅读）
 ├── skills/ (139个技能详细文档)
@@ -363,7 +363,7 @@ git clone https://github.com/yourusername/xiaohongshu-skills.git
 cd xiaohongshu-skills
 ```
 
-Claude Code 会自动读取 `.claude-plugin/marketplace.json` 并识别所有技能。
+Claude Code 会自动读取 `.claude-plugin/plugin.json` 并从 `skills/` 目录自动发现所有技能。
 
 **使用方式**：
 在 Claude Code 对话中，相关技能会自动触发。也可以手动指定：
