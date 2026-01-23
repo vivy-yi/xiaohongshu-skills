@@ -12,8 +12,8 @@
     {
       "name": "skills",
       "source": {
-        "source": "local",
-        "path": "./"
+        "source": "url",
+        "url": "https://github.com/vivy-yi/xiaohongshu-skills.git"
       },
       "description": "144个完整的小红书运营技能 - 覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类",
       "version": "3.0.0",
