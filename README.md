@@ -84,8 +84,16 @@ xiaohongshu-skills/
 - 实战案例演示
 
 **第二步：安装插件**
+
 ```bash
-git clone https://github.com/yourusername/xiaohongshu-skills.git
+# 在 Claude Code 中执行插件安装命令
+/plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
+```
+
+或者手动克隆：
+
+```bash
+git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
 ```
 
@@ -349,17 +357,17 @@ cd xiaohongshu-skills
 
 ### Claude Code 插件安装（推荐）
 
-本项目已配置为 Claude Code 插件市场格式。
+本项目已配置为 Claude Code 插件格式。
 
 **安装方式**：
 ```bash
 # 在 Claude Code 中执行
-/claude-plugin install <repository-url>
+/plugin install https://github.com/vivy-yi/xiaohongshu-skills.git
 ```
 
 或者将项目克隆到本地：
 ```bash
-git clone https://github.com/yourusername/xiaohongshu-skills.git
+git clone https://github.com/vivy-yi/xiaohongshu-skills.git
 cd xiaohongshu-skills
 ```
 
